@@ -1,7 +1,7 @@
 <h1 align="center">Manuel Laguna Prieto</h1>
 <p align="center">
   Desarrollador web junior · Técnico Superior en DAW (2026)<br>
-  Busco mi primer puesto en <b>remoto</b> o <b>híbrido en Bizkaia</b> (Bilbao y alrededores)
+  Busco mi primer puesto: <b>remoto</b>, <b>híbrido</b> o <b>presencial en Bizkaia</b> (Bilbao y alrededores)
 </p>
 
 <p align="center">
@@ -50,4 +50,4 @@ Interfaces de un panel de administración con React, TypeScript, Tailwind y Zust
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-Español nativo · Inglés B1 · Disponible desde finales de enero de 2027
+Español nativo · Inglés B1 · Carnet B y coche propio · Disponible desde finales de enero de 2027

@@ -1,34 +1,35 @@
 <h1 align="center">Manuel Laguna Prieto</h1>
 <p align="center">
   Desarrollador web junior · Técnico Superior en DAW (2026)<br>
-  Bizkaia o remoto
+  Busco mi primer puesto en <b>remoto</b> o <b>híbrido en Bizkaia</b> (Bilbao y alrededores)
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/manuel-laguna-687518376"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:manuellagunaprieto74@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://gainora.vercel.app"><img src="https://img.shields.io/badge/Gainora-demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Gainora"></a>
+  <a href="https://gainora.vercel.app"><img src="https://img.shields.io/badge/Demo_Gainora-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo de Gainora"></a>
 </p>
 
 ---
 
 ### Sobre mí
 
-Construyo aplicaciones web con React y Node, y automatizo procesos con n8n.
-Trabajo con asistentes de IA (Claude Code) y reviso y pruebo todo lo que generan.
-Me interesa entender el problema de quien va a usar la herramienta antes de escribir código.
+Construyo aplicaciones web completas con React, Node y PostgreSQL, y automatizo procesos con n8n e IA.
+Trabajo a diario con Claude Code: le defino las tareas, reviso lo que genera y lo pruebo antes de darlo por bueno. Para mí lo importante es entender el problema de quien va a usar la herramienta y dejar el sistema funcionando, no solo escrito.
 
-### Proyectos
+### Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [**Gainora**](https://github.com/Kmanuu/GAINORA) | App de facturación y control de rentabilidad para autónomos: clientes, contratos, horas, costes y facturación VeriFactu. Multi-empresa, 5 roles, JWT. [Demo](https://gainora.vercel.app) | React 19 · TypeScript · Node · Express · Prisma · PostgreSQL |
-| **Coalward** | Tower defense para navegador publicado en CrazyGames: 5 mapas, 8 torres, jefe final, ES/EN, móvil y escritorio. | Phaser 3 · JavaScript |
+| [**Gainora**](https://github.com/Kmanuu/gainora) · [demo](https://gainora.vercel.app) | SaaS de rentabilidad y facturación para autónomos: multi-empresa con 5 roles, facturas encadenadas con hash y QR, IVA e IRPF trimestral, Stripe en modo test. Proyecto final de DAW. | React 19 · TypeScript · Node · Express · Prisma · PostgreSQL · Vitest · Playwright |
+| [**Recepcionista IA para Instagram**](https://github.com/Kmanuu/recepcionista-ia-instagram) | Bot que contesta los DM de negocios locales con sus precios y horarios reales, captura leads y recuerda citas. Desplegado en un VPS propio y validado con una batería de 16 ataques. | n8n · Claude API · Docker · Caddy · PostgreSQL · Google Sheets |
+
+**En privado** (los enseño en una entrevista): una tienda de ropa con catálogo y reservas en un monorepo con pnpm (Express 5, Prisma, MySQL, React 19, zod, 205 tests y despliegue con Docker y Caddy), y un sistema de agentes de Claude Code que trabajan por turnos programados con GitHub Actions.
 
 ### Experiencia
 
-**Tandem**, consultora de software de gestión · Desarrollador web en prácticas · feb-may 2026
-Panel de administración con React, TypeScript, Tailwind y Zustand; APIs REST integradas con Sage y Zoho.
+**Tandem**, consultora de software de gestión · Desarrollador web en prácticas · feb-may 2026<br>
+Interfaces de un panel de administración con React, TypeScript, Tailwind y Zustand, y consumo de APIs REST integradas con Sage y Zoho.
 
 ### Stack
 
@@ -37,11 +38,16 @@ Panel de administración con React, TypeScript, Tailwind y Zustand; APIs REST in
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
+
+Español nativo · Inglés B1 · Disponible desde finales de enero de 2027

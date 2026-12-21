@@ -23,8 +23,9 @@ Trabajo a diario con Claude Code: le defino las tareas, reviso lo que genera y l
 |---|---|---|
 | [**Gainora**](https://github.com/Kmanuu/gainora) · [demo](https://gainora.vercel.app) | SaaS de rentabilidad y facturación para autónomos: multi-empresa con 5 roles, facturas encadenadas con hash y QR, IVA e IRPF trimestral, Stripe en modo test. Proyecto final de DAW. | React 19 · TypeScript · Node · Express · Prisma · PostgreSQL · Vitest · Playwright |
 | [**Recepcionista IA para Instagram**](https://github.com/Kmanuu/recepcionista-ia-instagram) | Bot que contesta los DM de negocios locales con sus precios y horarios reales, captura leads y recuerda citas. Desplegado en un VPS propio y validado con una batería de 16 ataques. | n8n · Claude API · Docker · Caddy · PostgreSQL · Google Sheets |
+| [**Motor de precios para moda importada**](https://github.com/Kmanuu/motor-precios-importacion) | Librería que calcula el coste real de cada prenda importada (cambio, flete por peso volumétrico, seguro), el precio de venta para un margen y el descuento por look, todo al céntimo. | TypeScript · zod · Vitest |
 
-**En privado** (los enseño en una entrevista): una tienda de ropa con catálogo y reservas en un monorepo con pnpm (Express 5, Prisma, MySQL, React 19, zod, 205 tests y despliegue con Docker y Caddy), y un sistema de agentes de Claude Code que trabajan por turnos programados con GitHub Actions.
+**En privado** (los enseño en una entrevista): el resto de la tienda de ropa a la que pertenece el motor de precios, un monorepo con pnpm (Express 5, Prisma, MySQL, React 19, 205 tests y despliegue con Docker y Caddy), y un sistema de agentes de Claude Code que trabajan por turnos programados con GitHub Actions.
 
 ### Experiencia
 
